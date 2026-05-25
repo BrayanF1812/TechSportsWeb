@@ -1,0 +1,30 @@
+:root {
+    --primary-color: #8C52FF;
+    --dark-bg: #000000;
+}
+
+body {
+    margin: 0;
+    background-color: var(--dark-bg); /* Esto evita el fondo blanco al cargar */
+    overflow-x: hidden;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.animated-bg {
+    background: linear-gradient(-45deg, #000000, #0a031a, #1a0b33, #000000);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
